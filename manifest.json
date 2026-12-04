@@ -13,5 +13,5 @@
       "required": true
     }
   ],
-  "release": { "provider": "github", "asset": "Boxroom-WallCalendar-1.6.0.zip", "checksumAsset": "SHA256SUMS.txt", "destination": "Mods" }
+  "release": { "provider": "github", "asset": "Boxroom-WallCalendar-*.zip", "checksumAsset": "SHA256SUMS.txt", "destination": "Mods" }
 }

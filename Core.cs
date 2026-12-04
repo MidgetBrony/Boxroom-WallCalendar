@@ -7,7 +7,7 @@ using SteamShelf.Placeables;
 using SteamShelf.PlayerTools;
 using UnityEngine;
 
-[assembly: MelonInfo(typeof(BoxroomWallCalendar.Core), "Wall Calendar", "1.6.0", "MidgetBrony")]
+[assembly: MelonInfo(typeof(BoxroomWallCalendar.Core), "Wall Calendar", "1.6.2", "MidgetBrony")]
 [assembly: MelonGame("NestedLoop", "BOXROOM")]
 namespace BoxroomWallCalendar;
 
@@ -23,7 +23,6 @@ public sealed class Core : MelonMod
         CalendarTextCanvas.Initialize();
         CalendarDoodles.Initialize();
         CalendarFeeds.Initialize();
-        LoggerInstance.Msg("Registered Wall Calendar in BOXROOM's Mods catalogue.");
     }
 }
 
@@ -191,8 +190,6 @@ internal sealed class CalendarArtVerifier : MonoBehaviour
     private void Start()
     {
         GameImagePainter painter = GetComponent<GameImagePainter>();
-        IPlaceable linked = GetComponent<IPlaceable>();
-        MelonLogger.Msg($"[Wall Calendar] Native art ready: painter={painter != null}, firstPlaceable={linked?.GetType().Name}, rootCollider={GetComponent<BoxCollider>() != null}");
     }
 }
 
